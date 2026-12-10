@@ -2,20 +2,24 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Pets</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/main-BMdpN4OL.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/shared-Cs9m6wb7.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-DTtP3u-F.css">
+  <script type="module" crossorigin src="./assets/main-Dbzf1Xdu.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/shared-DRaUu5cQ.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-DMBZfyBS.css">
 </head><body>
-<a class="loginbtn" href="admin.html">Login</a>
-<div class="wrap">
-  <section class="hero">
-    <h1 id="shop">Pets</h1>
-    <p id="desc">Meet the pets looking for a home. Tap a card to see photos and get in touch.</p>
-    <div class="stage" id="stage"><canvas id="rat"></canvas></div>
-  </section>
-  <section id="rats"><h2 class="t">Our pets</h2><div class="grid" id="grid"></div></section>
-</div>
-<footer class="credit">3d rat by <a href="https://sketchfab.com/Nestaeric" target="_blank" rel="noopener">Nestaeric</a> on <a href="https://sketchfab.com" target="_blank" rel="noopener">Sketchfab</a>, licensed <a href="http://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></footer>
+<header class="top">
+  <div class="brand"><div class="stage" id="stage" title="Click the rat!"><canvas id="rat"></canvas></div><span id="shop">Pets</span></div>
+  <button class="pill" id="aboutBtn">About us</button>
+  <span></span>
+</header>
+
+<main class="wrap">
+  <h1 class="t">Meet our pets</h1>
+  <div class="grid" id="grid"></div>
+</main>
+<footer class="foot"><a href="admin.html">Admin login</a></footer>
+
+<div id="desk"></div>
+<nav id="dock" aria-label="Open windows" hidden></nav>
 
 <div id="lb" hidden>
   <img id="lbimg" alt="" draggable="false">
@@ -23,6 +27,5 @@
   <div class="lbbar"><button id="lbout" aria-label="Zoom out">−</button><button id="lbin" aria-label="Zoom in">+</button><button id="lbx" aria-label="Close">×</button></div>
   <button class="lbnav" id="lbprev" aria-label="Previous photo">‹</button><button class="lbnav" id="lbnext" aria-label="Next photo">›</button>
 </div>
-<div id="modal" hidden><div id="box"><button id="x" aria-label="Close">x</button><div id="mbody"></div></div></div>
 
 </body></html>

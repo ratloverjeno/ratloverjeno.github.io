@@ -21,32 +21,19 @@
         "media/1793955223020-6166b8.png",
         "media/1793955223042-95515a.gif"
       ],
-      "extras": [
-        {
-          "label": "is it gay?",
-          "value": "yes"
-        }
-      ],
-      "breed": ""
-    },
-    {
-      "id": "mw4qpo05",
-      "name": "john",
-      "sex": "Female",
-      "age": "56",
-      "color": "red and purple",
-      "cover": "media/1793955386062-035254.gif",
-      "price": "$800,000,000",
-      "status": "Available",
-      "about": "this ret col asf",
-      "gallery": [
-        "media/1793955422522-ee3339.png",
-        "media/1793955422531-75dacf.png",
-        "media/1793955422536-b37d12.gif"
-      ],
       "extras": [],
       "breed": ""
     }
   ],
-  "description": "Meet the rats looking for a home.\nTap a card to see photos and get in touch.\nall purchases made in person in the Allegheny County area.\n\nall of our rats are well feed and socialized with humans and other rats."
+  "description": "Meet the rats looking for a home.\nTap a card to see photos and get in touch.\nall purchases made in person in the Allegheny County area.\n\nall of our rats are well feed and socialized with humans and other rats.",
+  "show": {
+    "status": false,
+    "sex": true,
+    "age": true,
+    "price": false,
+    "breed": true,
+    "color": true,
+    "extras": true,
+    "about": true
+  }
 }

@@ -1,7 +1,7 @@
 {
-  "shopName": "Rat Lover ",
+  "shopName": "Rat Lovers",
   "contactEmail": "you@example.com",
-  "emailTemplate": "Hi!\n\nI'm interested in {name} ({sex}, {age}, {color}), listed at {price}.\n\nMy name:\nMy city:\nHave you kept rats before?\nWhen could I pick up?\n\nThanks!",
+  "emailTemplate": "Hi!\n\nI'm interested in {name} ({sex}, {age}, {color})\nMy name:\nMy city:\n\n\nThanks!",
   "pets": [
     {
       "id": "mw4qly6l",
@@ -9,23 +9,16 @@
       "sex": "Female",
       "age": "56",
       "color": "red and purple",
-      "cover": "media/1794019145548-79075b.jpeg",
-      "price": "$6,778,998,766,978,979,866",
+      "cover": "",
+      "price": "",
       "status": "Available",
       "about": "this ret col asf",
-      "gallery": [
-        "media/1793955222979-2778f8.png",
-        "media/1793955222989-32eb9f.png",
-        "media/1793955222999-1a8c23.png",
-        "media/1793955223008-9d8b41.png",
-        "media/1793955223020-6166b8.png",
-        "media/1793955223042-95515a.gif"
-      ],
+      "gallery": [],
       "extras": [],
       "breed": ""
     }
   ],
-  "description": "Meet the rats looking for a home.\nTap a card to see photos and get in touch.\nall purchases made in person in the Allegheny County area.\n\nall of our rats are well feed and socialized with humans and other rats.",
+  "description": "all purchases made in person in the Allegheny County area.\nall of our rats are well feed and socialized with humans and other rats.",
   "show": {
     "status": false,
     "sex": true,

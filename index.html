@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Pets</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/site.css">
+</head><body>
+<a class="loginbtn" href="admin.html">Login</a>
+<div class="wrap">
+  <section class="hero">
+    <h1 id="shop">Pets</h1>
+    <p id="desc">Meet the pets looking for a home. Tap a card to see photos and get in touch.</p>
+    <div class="stage" id="stage"><canvas id="rat"></canvas></div>
+  </section>
+  <section id="rats"><h2 class="t">Our pets</h2><div class="grid" id="grid"></div></section>
+</div>
+<footer class="credit">3d rat by <a href="https://sketchfab.com/Nestaeric" target="_blank" rel="noopener">Nestaeric</a> on <a href="https://sketchfab.com" target="_blank" rel="noopener">Sketchfab</a>, licensed <a href="http://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></footer>
+
+<div id="lb" hidden>
+  <img id="lbimg" alt="" draggable="false">
+  <video id="lbvid" controls playsinline loop hidden></video>
+  <div class="lbbar"><button id="lbout" aria-label="Zoom out">−</button><button id="lbin" aria-label="Zoom in">+</button><button id="lbx" aria-label="Close">×</button></div>
+  <button class="lbnav" id="lbprev" aria-label="Previous photo">‹</button><button class="lbnav" id="lbnext" aria-label="Next photo">›</button>
+</div>
+<div id="modal" hidden><div id="box"><button id="x" aria-label="Close">x</button><div id="mbody"></div></div></div>
+
+<script type="module" src="/src/site.js"></script>
+<script type="module" src="/src/rat3d.js"></script>
+</body></html>

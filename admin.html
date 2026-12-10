@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Pet Shop Admin</title>
+<meta name="robots" content="noindex">
+<script>try{document.documentElement.dataset.theme=localStorage.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}catch(e){}</script>
+<link rel="stylesheet" href="/src/admin.css">
+</head><body>
+
+<div id="login" hidden><div class="box">
+  <h1>Log in to edit the shop</h1>
+  <p class="hint">Your changes are saved to your GitHub repository, so you log in with a GitHub access token.</p>
+  <form id="loginForm">
+    <label for="tok">GitHub token</label>
+    <input id="tok" type="password" autocomplete="current-password" placeholder="github_pat_…" required>
+    <label class="check"><input id="remember" type="checkbox" checked> Stay logged in on this device</label>
+    <p id="loginErr" role="alert"></p>
+    <button type="submit" id="loginBtn">Log in</button>
+  </form>
+  <details style="margin-top:16px"><summary>How do I get a token?</summary>
+    <ol>
+      <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub's new fine-grained token page</a>.</li>
+      <li>Name it (e.g. "Rat shop admin") and pick an expiration.</li>
+      <li>Repository access: <b>Only select repositories</b>, then pick your shop's repository.</li>
+      <li>Permissions: <b>Contents</b>: <b>Read and write</b>.</li>
+      <li>Click Generate token, copy it and paste it here.</li>
+    </ol>
+    <p class="hint">Keep the token private, like a password. If it leaks, delete it on GitHub and make a new one.</p>
+  </details>
+  <a class="back" href="./">&larr; Back to the website</a>
+</div></div>
+
+<div id="app" hidden>
+<header><h1>Pet Shop Admin</h1><a href="./" target="_blank">View website</a>
+<button class="light" id="themeBtn" data-act="theme"></button>
+<button class="light" data-act="save">Save and publish</button>
+<button class="light" data-act="logout">Log out</button></header>
+<main>
+  <div class="box"><h2>Shop settings</h2>
+    <div class="row">
+      <div><label>Shop name</label><input id="shopName" data-s="shopName"></div>
+      <div><label>Email where messages go</label><input id="contactEmail" data-s="contactEmail" type="email"></div>
+    </div>
+    <label>Description under the title</label><textarea id="description" data-s="description" rows="2"></textarea>
+    <label>Email template</label><textarea id="emailTemplate" data-s="emailTemplate" rows="7"></textarea>
+    <p class="hint">Visitors get this email pre-filled. Use {name} {breed} {sex} {age} {color} {price} to insert the pet's details.</p>
+  </div>
+  <div class="top" style="margin-bottom:12px"><h2>Your pets</h2><button data-act="add">+ Add a pet</button></div>
+  <p class="hint" style="margin:0 0 10px">Click a pet to edit it. Drag pets, or use the arrows, to set the order they appear on the website.</p>
+  <div id="pets"></div>
+  <p class="hint" id="repoNote"></p>
+</main></div>
+<div id="toast"></div>
+
+<script type="module" src="/src/admin.js"></script>
+</body></html>

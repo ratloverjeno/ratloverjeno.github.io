@@ -4,17 +4,33 @@
   "emailTemplate": "Hi!\n\nI'm interested in {name} ({sex}, {age}, {color})\nMy name:\nMy city:\n\n\nThanks!",
   "pets": [
     {
-      "id": "my3cd0iv0da",
+      "id": "my3cmokr39w",
       "name": "Dingus",
       "breed": "",
       "extras": [],
       "sex": "Male",
       "age": "",
       "color": "",
-      "cover": "media/1798224422010-eb762c.jpg",
+      "cover": "media/1798225028542-ec7492.jpg",
       "price": "",
       "status": "Available",
       "about": "",
+      "gallery": [
+        "media/1798225057286-cd1ace.jpg"
+      ]
+    },
+    {
+      "id": "my3cd0iv0da",
+      "name": "Tralala",
+      "breed": "Fancy",
+      "extras": [],
+      "sex": "Male",
+      "age": "",
+      "color": "Silver Grey and White",
+      "cover": "media/1798224422010-eb762c.jpg",
+      "price": "$10",
+      "status": "Available",
+      "about": "Tralala is a handsome little boy with a big personality and an even bigger heart! He's a sweet, playful rat who absolutely loves attention and spending time with people.\n\nHe enjoys giving little kisses and licks, showing off his playful side, and happily hopping around when it's time to play. He's full of charm and curiosity and loves being included in whatever you're doing.\n\nIf you're looking for an affectionate little companion with a fun-loving personality, Tralala might just be the perfect addition to your family!",
       "gallery": []
     },
     {

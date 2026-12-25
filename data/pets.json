@@ -4,17 +4,31 @@
   "emailTemplate": "Hi!\n\nI'm interested in {name} ({sex}, {age}, {color})\nMy name:\nMy city:\n\n\nThanks!",
   "pets": [
     {
-      "id": "my3cmokr39w",
-      "name": "Dingus",
+      "id": "my3cvurk9dq",
+      "name": "New pet",
       "breed": "",
       "extras": [],
-      "sex": "Male",
+      "sex": "Female",
       "age": "",
       "color": "",
-      "cover": "media/1798225028542-ec7492.jpg",
+      "cover": "",
       "price": "",
       "status": "Available",
       "about": "",
+      "gallery": []
+    },
+    {
+      "id": "my3cmokr39w",
+      "name": "Lovely",
+      "breed": "Fancy",
+      "extras": [],
+      "sex": "Female",
+      "age": "",
+      "color": "Grey and white",
+      "cover": "media/1798225028542-ec7492.jpg",
+      "price": "$10",
+      "status": "Available",
+      "about": "Lovely is a beautiful girl with an incredibly affectionate personality and a curious, adventurous spirit! She absolutely adores human attention and will happily shower you with sweet little licks and kisses whenever she gets the chance.\n\nShe's a social little lady who enjoys playing and interacting with her rat friends, but she also has a special love for her humans. Lovely even comes when called, making her a wonderful little companion!\n\nDon't let her sweet side fool you, though! Lovely is quite the explorer. She's always ready for a new adventure and will happily investigate anything that catches her curiosity. If given the opportunity, she'll be off exploring before you know it!\n\nIf you're looking for a loving, interactive, playful girl with an adventurous streak, Lovely could be the perfect addition to your family!",
       "gallery": [
         "media/1798225057286-cd1ace.jpg"
       ]

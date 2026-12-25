@@ -13,7 +13,10 @@
       "price": "",
       "status": "Available",
       "about": "this ret col asf",
-      "gallery": [],
+      "gallery": [
+        "media/1798223901714-d6e87b.jpg",
+        "media/1798223903443-9c94cb.jpg"
+      ],
       "extras": [
         {
           "label": "",

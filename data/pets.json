@@ -4,15 +4,29 @@
   "emailTemplate": "Hi!\n\nI'm interested in {name} ({sex}, {age}, {color})\nMy name:\nMy city:\n\n\nThanks!",
   "pets": [
     {
-      "id": "mw4qly6l",
-      "name": "Penis man",
+      "id": "my3cd0iv0da",
+      "name": "Dingus",
+      "breed": "",
+      "extras": [],
       "sex": "Male",
-      "age": "5",
-      "color": "red and purple",
-      "cover": "media/1798223883867-a2ddee.jpg",
+      "age": "",
+      "color": "",
+      "cover": "media/1798224422010-eb762c.jpg",
       "price": "",
       "status": "Available",
-      "about": "this ret col asf",
+      "about": "",
+      "gallery": []
+    },
+    {
+      "id": "mw4qly6l",
+      "name": "Orange Man",
+      "sex": "Male",
+      "age": "",
+      "color": "Beige and white",
+      "cover": "media/1798223883867-a2ddee.jpg",
+      "price": "$10",
+      "status": "Available",
+      "about": "🐀 Meet Orange! 🧡\n\nOrange is a very bright and beautiful orange, beige, and white fancy rat with a sweet personality! He loves to play, take cozy naps, and give little licks to show affection. He is a playful, sleepy, and lovable little guy who would make a wonderful companion. ❤️\n\nIf you're looking for a cute little friend to bring joy and love into your home, Orange might be the perfect match! 🐾",
       "gallery": [
         "media/1798223901714-d6e87b.jpg",
         "media/1798223903443-9c94cb.jpg"
@@ -23,7 +37,7 @@
           "value": ""
         }
       ],
-      "breed": ""
+      "breed": "Fancy"
     }
   ],
   "description": "all purchases made in person in the Allegheny County area.\nall of our rats are well feed and socialized with humans and other rats.",

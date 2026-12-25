@@ -6,15 +6,20 @@
     {
       "id": "mw4qly6l",
       "name": "Penis man",
-      "sex": "Female",
-      "age": "56",
+      "sex": "Male",
+      "age": "5",
       "color": "red and purple",
-      "cover": "media/1796951403858-a9636a.png",
+      "cover": "media/1798223870542-27da8c.jpg",
       "price": "",
       "status": "Available",
       "about": "this ret col asf",
       "gallery": [],
-      "extras": [],
+      "extras": [
+        {
+          "label": "",
+          "value": ""
+        }
+      ],
       "breed": ""
     }
   ],
@@ -22,7 +27,7 @@
   "show": {
     "status": false,
     "sex": true,
-    "age": true,
+    "age": false,
     "price": false,
     "breed": true,
     "color": true,

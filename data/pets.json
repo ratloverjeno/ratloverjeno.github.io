@@ -24,7 +24,12 @@
     {
       "id": "my3cmokr39w",
       "name": "Lovely",
-      "extras": [],
+      "extras": [
+        {
+          "label": "Special Coat Marking",
+          "value": "White heart Shape on Chest"
+        }
+      ],
       "sex": "Female",
       "age": "",
       "color": "Grey and white",

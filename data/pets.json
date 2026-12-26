@@ -5,7 +5,7 @@
   "pets": [
     {
       "id": "my4vgzi7kxb",
-      "name": "New pet",
+      "name": "Henry",
       "extras": [],
       "sex": "Male",
       "birthday": "",
@@ -22,7 +22,7 @@
     },
     {
       "id": "my4vgyyf38a",
-      "name": "New pet",
+      "name": "Kota",
       "extras": [],
       "sex": "Female",
       "birthday": "",
@@ -39,7 +39,7 @@
     },
     {
       "id": "my4vgyf39o4",
-      "name": "New pet",
+      "name": "Buttercup",
       "extras": [],
       "sex": "Female",
       "birthday": "",
@@ -58,7 +58,7 @@
     },
     {
       "id": "my4uvt4vmlv",
-      "name": "New pet",
+      "name": "Bubbles",
       "extras": [],
       "sex": "Female",
       "birthday": "",
@@ -75,7 +75,7 @@
     },
     {
       "id": "my4uvszopi4",
-      "name": "Peaches",
+      "name": "Blossum",
       "extras": [],
       "sex": "Female",
       "birthday": "",

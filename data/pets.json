@@ -18,7 +18,8 @@
       "birthday": "",
       "ears": "",
       "coat": "",
-      "marking": ""
+      "marking": "",
+      "eyes": ""
     },
     {
       "id": "my3cmokr39w",
@@ -37,7 +38,8 @@
       "birthday": "",
       "ears": "",
       "coat": "",
-      "marking": ""
+      "marking": "",
+      "eyes": ""
     },
     {
       "id": "my3cd0iv0da",
@@ -54,7 +56,8 @@
       "birthday": "",
       "ears": "",
       "coat": "",
-      "marking": ""
+      "marking": "",
+      "eyes": ""
     },
     {
       "id": "mw4qly6l",
@@ -79,20 +82,22 @@
       "birthday": "",
       "ears": "Standard",
       "coat": "Standard",
-      "marking": "Self"
+      "marking": "Self",
+      "eyes": ""
     }
   ],
   "description": "all purchases made in person in the Allegheny County area.\nall of our rats are well feed and socialized with humans and other rats.",
   "show": {
     "status": false,
     "sex": true,
-    "age": false,
+    "age": true,
     "birthday": true,
     "price": false,
     "ears": true,
     "coat": true,
     "marking": true,
     "color": true,
+    "eyes": true,
     "extras": true,
     "about": true
   }

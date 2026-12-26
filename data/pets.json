@@ -48,11 +48,13 @@
       "marking": "",
       "color": "",
       "eyes": "",
-      "cover": "media/1798317033148-318efc.jpg",
+      "cover": "",
       "price": "",
       "status": "Available",
       "about": "",
-      "gallery": []
+      "gallery": [
+        "media/1798317065923-1dde82.jpg"
+      ]
     },
     {
       "id": "my4uvt4vmlv",

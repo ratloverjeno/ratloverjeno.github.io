@@ -82,7 +82,7 @@
       "ears": "Standard",
       "coat": "Standard",
       "marking": "",
-      "color": "",
+      "color": "Champagne",
       "eyes": "",
       "cover": "media/1798316811177-12c0e8.jpg",
       "price": "",
@@ -167,6 +167,24 @@
       "eyes": "Black"
     },
     {
+      "id": "my3cd0iv0da",
+      "name": "Tralala",
+      "extras": [],
+      "sex": "Male",
+      "age": "",
+      "color": "Silver Grey and White",
+      "cover": "media/1798224422010-eb762c.jpg",
+      "price": "",
+      "status": "Available",
+      "about": "Tralala is a handsome little boy with a big personality and an even bigger heart! He's a sweet, playful rat who absolutely loves attention and spending time with people.\n\nHe enjoys giving little kisses and licks, showing off his playful side, and happily hopping around when it's time to play. He's full of charm and curiosity and loves being included in whatever you're doing.\n\nIf you're looking for an affectionate little companion with a fun-loving personality, Tralala might just be the perfect addition to your family!",
+      "gallery": [],
+      "birthday": "",
+      "ears": "Standard",
+      "coat": "Standard",
+      "marking": "Irish",
+      "eyes": "Black"
+    },
+    {
       "id": "my3cmokr39w",
       "name": "Lovely",
       "extras": [
@@ -192,31 +210,13 @@
       "eyes": "Black"
     },
     {
-      "id": "my3cd0iv0da",
-      "name": "Tralala",
-      "extras": [],
-      "sex": "Male",
-      "age": "",
-      "color": "Silver Grey and White",
-      "cover": "media/1798224422010-eb762c.jpg",
-      "price": "$10",
-      "status": "Available",
-      "about": "Tralala is a handsome little boy with a big personality and an even bigger heart! He's a sweet, playful rat who absolutely loves attention and spending time with people.\n\nHe enjoys giving little kisses and licks, showing off his playful side, and happily hopping around when it's time to play. He's full of charm and curiosity and loves being included in whatever you're doing.\n\nIf you're looking for an affectionate little companion with a fun-loving personality, Tralala might just be the perfect addition to your family!",
-      "gallery": [],
-      "birthday": "",
-      "ears": "Standard",
-      "coat": "Standard",
-      "marking": "Irish",
-      "eyes": "Black"
-    },
-    {
       "id": "mw4qly6l",
       "name": "Orange Man",
       "sex": "Male",
       "age": "",
       "color": "Amber",
       "cover": "media/1798223883867-a2ddee.jpg",
-      "price": "$10",
+      "price": "",
       "status": "Available",
       "about": "🐀 Meet Orange! 🧡\n\nOrange is a very bright with a sweet personality! He loves to play, take cozy naps, and give little licks to show affection. He is a playful, sleepy, and lovable little guy who would make a wonderful companion. ❤️\n\nIf you're looking for a cute little friend to bring joy and love into your home, Orange might be the perfect match! 🐾",
       "gallery": [

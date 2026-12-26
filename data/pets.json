@@ -6,7 +6,6 @@
     {
       "id": "my3cvurk9dq",
       "name": "New pet",
-      "breed": "",
       "extras": [],
       "sex": "Female",
       "age": "",
@@ -15,12 +14,15 @@
       "price": "",
       "status": "Available",
       "about": "",
-      "gallery": []
+      "gallery": [],
+      "birthday": "",
+      "ears": "",
+      "coat": "",
+      "marking": ""
     },
     {
       "id": "my3cmokr39w",
       "name": "Lovely",
-      "breed": "Fancy",
       "extras": [],
       "sex": "Female",
       "age": "",
@@ -31,12 +33,15 @@
       "about": "Lovely is a beautiful girl with an incredibly affectionate personality and a curious, adventurous spirit! She absolutely adores human attention and will happily shower you with sweet little licks and kisses whenever she gets the chance.\n\nShe's a social little lady who enjoys playing and interacting with her rat friends, but she also has a special love for her humans. Lovely even comes when called, making her a wonderful little companion!\n\nDon't let her sweet side fool you, though! Lovely is quite the explorer. She's always ready for a new adventure and will happily investigate anything that catches her curiosity. If given the opportunity, she'll be off exploring before you know it!\n\nIf you're looking for a loving, interactive, playful girl with an adventurous streak, Lovely could be the perfect addition to your family!",
       "gallery": [
         "media/1798225057286-cd1ace.jpg"
-      ]
+      ],
+      "birthday": "",
+      "ears": "",
+      "coat": "",
+      "marking": ""
     },
     {
       "id": "my3cd0iv0da",
       "name": "Tralala",
-      "breed": "Fancy",
       "extras": [],
       "sex": "Male",
       "age": "",
@@ -45,18 +50,22 @@
       "price": "$10",
       "status": "Available",
       "about": "Tralala is a handsome little boy with a big personality and an even bigger heart! He's a sweet, playful rat who absolutely loves attention and spending time with people.\n\nHe enjoys giving little kisses and licks, showing off his playful side, and happily hopping around when it's time to play. He's full of charm and curiosity and loves being included in whatever you're doing.\n\nIf you're looking for an affectionate little companion with a fun-loving personality, Tralala might just be the perfect addition to your family!",
-      "gallery": []
+      "gallery": [],
+      "birthday": "",
+      "ears": "",
+      "coat": "",
+      "marking": ""
     },
     {
       "id": "mw4qly6l",
       "name": "Orange Man",
       "sex": "Male",
       "age": "",
-      "color": "Beige and white",
+      "color": "Amber",
       "cover": "media/1798223883867-a2ddee.jpg",
       "price": "$10",
       "status": "Available",
-      "about": "🐀 Meet Orange! 🧡\n\nOrange is a very bright and beautiful orange, beige, and white fancy rat with a sweet personality! He loves to play, take cozy naps, and give little licks to show affection. He is a playful, sleepy, and lovable little guy who would make a wonderful companion. ❤️\n\nIf you're looking for a cute little friend to bring joy and love into your home, Orange might be the perfect match! 🐾",
+      "about": "🐀 Meet Orange! 🧡\n\nOrange is a very bright with a sweet personality! He loves to play, take cozy naps, and give little licks to show affection. He is a playful, sleepy, and lovable little guy who would make a wonderful companion. ❤️\n\nIf you're looking for a cute little friend to bring joy and love into your home, Orange might be the perfect match! 🐾",
       "gallery": [
         "media/1798223901714-d6e87b.jpg",
         "media/1798223903443-9c94cb.jpg"
@@ -67,7 +76,10 @@
           "value": ""
         }
       ],
-      "breed": "Fancy"
+      "birthday": "",
+      "ears": "Standard",
+      "coat": "Standard",
+      "marking": "Self"
     }
   ],
   "description": "all purchases made in person in the Allegheny County area.\nall of our rats are well feed and socialized with humans and other rats.",
@@ -75,8 +87,11 @@
     "status": false,
     "sex": true,
     "age": false,
+    "birthday": true,
     "price": false,
-    "breed": true,
+    "ears": true,
+    "coat": true,
+    "marking": true,
     "color": true,
     "extras": true,
     "about": true

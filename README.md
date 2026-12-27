@@ -15,4 +15,5 @@ please don't edit these files by hand. Listings are changed from the site's admi
 
 This work is based on "Black Rat ( Free download )" (https://sketchfab.com/3d-models/black-rat-free-download-3db3acb4140d4de8bd62a171212bad9c) by Nestaeric (https://sketchfab.com/Nestaeric) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
 
+The site uses a slimmed-down copy of the model (fewer triangles, smaller textures, one animation).
 The model and its license file are in [`models/`](models/).

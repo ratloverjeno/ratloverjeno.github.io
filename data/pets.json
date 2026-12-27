@@ -236,7 +236,7 @@
       "eyes": "Dark Ruby"
     }
   ],
-  "description": "all purchases made in person in the Allegheny County area.\nall of our rats are well feed and socialized with humans and other rats.",
+  "description": "At Rat Lovers, we take pride in raising healthy, well-cared-for rats in a loving and nurturing environment. All of our rats receive proper nutrition, daily care, and plenty of hands-on attention.\n\nWe believe socialization is an important part of raising happy, well-adjusted companions. Our rats receive regular interaction with humans as well as opportunities to socialize with other rats. We spend plenty of time handling and interacting with them so they become comfortable and familiar with people.\n\nOur rats are accustomed to regular human interaction and are generally gentle and comfortable with handling. While biting is not typical, some may occasionally give gentle exploratory nibbles or licks as a form of curiosity or interaction.\n\nIn-Person Transactions: All purchases and rehoming arrangements are conducted in person within the Allegheny County, Pennsylvania area. This helps provide a safe and convenient experience for both our adopters and our rats.\n\nOur goal is to find each of our little companions a loving home where they will receive the same care, attention, and affection they’re accustomed to. Thank you for visiting Rat Lovers!",
   "show": {
     "status": false,
     "sex": true,
@@ -249,6 +249,7 @@
     "color": true,
     "eyes": true,
     "extras": true,
-    "about": true
+    "about": true,
+    "views": true
   }
 }

@@ -1,6 +1,6 @@
 {
   "shopName": "Rat Lovers",
-  "contactEmail": "RatLoversBuy@gmail.com",
+  "contactEmail": "ratloversbuy@gmail.com",
   "emailTemplate": "Hi!\n\nI'm interested in {name} ({sex}, {color})\nMy name:\nMy city:\n\n\nThanks!",
   "pets": [
     {

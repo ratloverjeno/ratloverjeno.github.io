@@ -5,20 +5,20 @@
   "pets": [
     {
       "id": "myd89esbury",
-      "name": "New pet",
+      "name": "Squinkle",
       "extras": [],
-      "sex": "Female",
+      "sex": "Male",
       "birthday": "",
-      "ears": "",
-      "coat": "",
-      "marking": "",
-      "color": "",
-      "eyes": "",
+      "ears": "Standard",
+      "coat": "Standard",
+      "marking": "Hooded",
+      "color": "Beige",
+      "eyes": "Black",
       "role": "Adoption",
       "cover": "media/1798822639352-46c021.jpg",
       "price": "",
       "status": "Available",
-      "about": "",
+      "about": "Meet Squinkle 🐀✨ A tiny, high-energy beige-and-white explorer with a big heart and nonstop curiosity. He’s always zooming around to scout new corners 🧭, wrestling and cuddling with his rat friends 🐾, and climbing up for human hangouts and shoulder rides 🤍. Equal parts fearless little adventurer and certified cozy snuggle bug, Squinkle makes every single day way more fun 💙💫",
       "gallery": [
         "media/1798822675924-ce0176.jpg",
         "media/1798822679184-bb9530.jpg"

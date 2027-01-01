@@ -203,7 +203,7 @@
       "eyes": "Black",
       "cover": "media/1798668561007-d39962.jpg",
       "price": "",
-      "status": "Available",
+      "status": "Reserved",
       "about": "Buttercup may be named after the toughest Powerpuff Girl, but don't let that fool you. 💚 Around her people, this brave girl turns into a total softie.\n\nShe's the first to volunteer for an adventure, whether that means scaling your leg, scouting out your hood or investigating whatever you're holding. Every mission ends the same way: a few little licks, a request for your full attention and a comfy spot right next to you. 🐀\n\nButtercup is looking for someone who can keep up with her bold side and still has plenty of time for cuddles.",
       "gallery": [
         "media/1798317077963-cb5713.jpg",
@@ -316,7 +316,7 @@
   ],
   "description": "At Rat Lovers, we raise healthy, happy rats with proper nutrition, daily care and plenty of love. Our rats are regularly handled and socialized with both people and other rats, so they're generally gentle and comfortable being held, though some may give a curious lick or gentle nibble. We only accept purchases made in person within Allegheny County, Pennsylvania, which keeps the process safe and convenient for adopters and rats alike. Our goal is to find each little companion a loving home, and we thank you for visiting!",
   "show": {
-    "status": false,
+    "status": true,
     "sex": true,
     "age": true,
     "birthday": true,

@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="./favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="./icon-192.png?v=3" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png?v=3">
+<title>Apply</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="./assets/apply-kn6wT_w0.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/shared-DNomn9bZ.js">
+  <link rel="modulepreload" crossorigin href="./assets/rat3d-CmnhPnYn.js">
+  <link rel="modulepreload" crossorigin href="./assets/page-COb5SPMw.js">
+  <link rel="stylesheet" crossorigin href="./assets/rat3d-UEKew21d.css">
+</head><body data-title="Apply">
+<canvas id="bg" aria-hidden="true"></canvas>
+<header class="top">
+  <a class="brand" href="./"><img class="logo" src="./icon-192.png?v=3" alt="" width="56" height="56"><span id="shop" data-shop>Rat Lovers</span></a>
+  <nav class="menu" aria-label="Pages"><a class="pill" href="./">Home</a><a class="pill" href="rats.html">Our Rats</a><a class="pill" href="about.html">About Us</a><a class="pill" href="apply.html" aria-current="page">Apply</a></nav>
+  <span></span>
+</header>
+<main class="applypage">
+  <form class="sheet" id="apply" novalidate hidden>
+    <h1>Apply</h1>
+    <div class="two">
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>City<input name="city" autocomplete="address-level2" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+    </div>
+    <div class="q" id="ratQ">
+      <span>Preferred rat or rats</span>
+      <details class="drop-pick" id="pick"><summary>Choose one or more</summary><div id="ratList"></div></details>
+    </div>
+    <fieldset class="q" id="waitQ" hidden>
+      <legend>No rats are available right now. Send this to join our waitlist.</legend>
+      <span>Preferred gender</span>
+      <div class="choices"><label><input type="radio" name="gender" value="Female">Female</label><label><input type="radio" name="gender" value="Male">Male</label><label><input type="radio" name="gender" value="No preference" checked>No preference</label></div>
+    </fieldset>
+    <label>Why are you interested in adopting pet rats?<textarea name="why" rows="4" required></textarea></label>
+    <label>Any questions for us? (optional)<textarea name="questions" rows="3"></textarea></label>
+    <fieldset class="q"><legend>Best way to reach you</legend>
+      <div class="choices"><label><input type="radio" name="reach" value="Text" required>Text</label><label><input type="radio" name="reach" value="Email">Email</label></div>
+    </fieldset>
+    <input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="formerr" id="err" role="alert" hidden></p>
+    <button class="btn" id="send">Send application</button>
+  </form>
+  <section class="sheet" id="done" hidden><h1 id="doneTitle">Application sent</h1><p class="about" id="doneText">Thank you! We will be in touch.</p><div class="acts"><a class="btn" href="rats.html">Back to our rats</a></div></section>
+</main>
+<footer class="foot"><a href="admin.html">Admin login</a></footer>
+</body></html>

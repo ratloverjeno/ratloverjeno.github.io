@@ -1,0 +1,1 @@
+var e=`ratloverjeno/ratloverjeno.github.io`,t=`https://ispfjzjhmwcrulwpvzvj.supabase.co`,n=`sb_publishable_cYQPEhC_npbLAnwvaZ3iRQ_J3zVMkPI`;export{n,t as r,e as t};

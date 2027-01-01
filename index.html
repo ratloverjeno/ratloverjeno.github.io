@@ -3,38 +3,41 @@
 <link rel="icon" href="./favicon.ico?v=3" sizes="48x48">
 <link rel="icon" href="./icon-192.png?v=3" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=3">
-<link rel="preload" href="./cheese.png" as="image"><title>Pets</title>
+<title>Rat Lovers</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/main-D6-Rl4Ki.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/config-BwxVIXhC.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-CZB1NTeH.css">
-</head><body>
+  <script type="module" crossorigin src="./assets/shared-DNomn9bZ.js"></script>
+  <script type="module" crossorigin src="./assets/rat3d-CmnhPnYn.js"></script>
+  <script type="module" crossorigin src="./assets/page-COb5SPMw.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/rat3d-UEKew21d.css">
+</head><body class="homepage" data-title="">
 <canvas id="bg" aria-hidden="true"></canvas>
 <header class="top">
-  <div class="brand"><img class="logo" src="./icon-192.png?v=3" alt="" width="56" height="56"><span id="shop">Pets</span></div>
-  <button class="pill" id="aboutBtn">About us</button>
+  <a class="brand" href="./"><img class="logo" src="./icon-192.png?v=3" alt="" width="56" height="56"><span id="shop" data-shop>Rat Lovers</span></a>
+  <nav class="menu" aria-label="Pages"><a class="pill" href="./" aria-current="page">Home</a><a class="pill" href="rats.html">Our Rats</a><a class="pill" href="about.html">About Us</a><a class="pill" href="apply.html">Apply</a></nav>
   <span></span>
 </header>
-
-<main class="wrap">
-  <h1 class="t">Meet our pets</h1>
-  <div class="grid" id="grid"></div>
-  <section id="parents" hidden>
-    <h2 class="t">Meet the parents</h2>
-    <div class="grid" id="parentGrid"></div>
+<main class="home">
+<div class="cut">
+  <div class="shot" id="shot"></div>
+  <div class="mission" id="mission">
+    <div class="mbrand"><img src="./icon-512.png?v=3" alt="" width="512" height="512"><span data-shop>Rat Lovers</span></div>
+    <span class="kicker" id="missionTitle"></span>
+    <p id="missionText"></p>
+  </div>
+  <a class="down" href="#more" aria-label="Scroll down for more"><svg viewBox="0 0 64 48" width="60" height="45" aria-hidden="true">
+    <defs><linearGradient id="arrowFace" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9e2"/><stop offset="1" stop-color="#ff8fab"/></linearGradient></defs>
+    <path class="side" d="M10 17 32 35 54 17"/><path class="face" d="M10 11 32 29 54 11"/><path class="shine" d="M11 9 32 26 53 9"/>
+  </svg></a>
+</div>
+<div class="more" id="more">
+  <section class="intro">
+    <h1 id="homeTitle">Rat Lovers</h1>
+    <p id="homeTag"></p>
   </section>
+  <div id="stories"></div>
+  <div class="acts"><a class="btn" id="btnRats" href="rats.html">Meet our rats</a><a class="btn alt" id="btnApply" href="apply.html">Apply to adopt</a></div>
+</div>
 </main>
 <footer class="foot"><a href="admin.html">Admin login</a></footer>
-
-<div id="desk"></div>
-<nav id="dock" aria-label="Open windows" hidden></nav>
-
-<div id="lb" hidden>
-  <img id="lbimg" alt="" draggable="false">
-  <video id="lbvid" controls playsinline loop hidden></video>
-  <div class="lbbar"><button id="lbout" aria-label="Zoom out">−</button><button id="lbin" aria-label="Zoom in">+</button><button id="lbx" aria-label="Close">×</button></div>
-  <button class="lbnav" id="lbprev" aria-label="Previous photo">‹</button><button class="lbnav" id="lbnext" aria-label="Next photo">›</button>
-</div>
-
 </body></html>

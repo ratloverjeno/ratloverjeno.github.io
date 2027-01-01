@@ -5,20 +5,20 @@
   "pets": [
     {
       "id": "mycd1c4il77",
-      "name": "New pet",
+      "name": "Mochi",
       "extras": [],
       "sex": "Male",
       "birthday": "",
-      "ears": "",
-      "coat": "",
-      "marking": "",
-      "color": "",
-      "eyes": "",
+      "ears": "Standard",
+      "coat": "Rex",
+      "marking": "Variegated",
+      "color": "Blue-Beige",
+      "eyes": "Black",
       "role": "Adoption",
       "cover": "media/1798769748657-6da755.jpg",
       "price": "",
       "status": "Available",
-      "about": "",
+      "about": "Meet Mochi 🐀✨\n\n\n\nSay hello to Mochi! This sweet, curious little guy has the softest coat, adorable eyes, and a gentle personality 🤍. He’s comfortable being handled, loves exploring, and is ready for a loving home with plenty of daily attention, enrichment, and a cozy cage 💕🏡.",
       "gallery": [
         "media/1798769881706-c2e876.jpg"
       ]

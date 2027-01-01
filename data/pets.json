@@ -4,6 +4,24 @@
   "emailTemplate": "Hi!\n\nI'm interested in {name} ({sex}, {color})\nMy name:\nMy city:\n\n\nThanks!",
   "pets": [
     {
+      "id": "myd9cnc4uk2",
+      "name": "Angel",
+      "extras": [],
+      "sex": "Female",
+      "birthday": "",
+      "ears": "Standard",
+      "coat": "Rex",
+      "marking": "Bareback",
+      "color": "Blue-Beige",
+      "eyes": "Black",
+      "role": "Adoption",
+      "cover": "media/1798824189308-a8b018.jpg",
+      "price": "",
+      "status": "Available",
+      "about": "",
+      "gallery": []
+    },
+    {
       "id": "myd95aw6gvt",
       "name": "Dots",
       "extras": [],

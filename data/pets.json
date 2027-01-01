@@ -140,12 +140,12 @@
       "color": "Russian Dove",
       "eyes": "Black",
       "role": "Adoption",
-      "cover": "media/1798752098780-ccd73a.jpg",
+      "cover": "media/1798752074882-42b539.jpg",
       "price": "",
       "status": "Available",
       "about": "Meet Sweet Pea! 💕 \n\nShe’s a sweet little Rex girl with the softest curly coat and an even sweeter personality. She warms up fast and is super curious, always coming right over to explore and see what you’re up to. ✨ She loves hanging out on your shoulder, sniffing around for treats, and curling up in a cozy hammock when she’s ready for a nap. 💤 Smart, gentle, and full of charm, Sweet Pea is ready to find a loving home with plenty of snacks, attention, and ratty friends to keep her company. 🐀💖",
       "gallery": [
-        "media/1798752074882-42b539.jpg"
+        "media/1798752098780-ccd73a.jpg"
       ]
     },
     {
@@ -159,12 +159,12 @@
       "marking": "Hooded",
       "color": "Amber",
       "eyes": "Black",
-      "cover": "media/1798769203022-d95cde.jpg",
+      "cover": "media/1798768973945-c826d2.jpg",
       "price": "",
       "status": "Available",
       "about": "Henry has one mission: find his human. 🐀 The moment you're near, he's ready to climb aboard, give your fingers a few friendly licks and remind you that he hasn't had nearly enough attention today.\n\nOnce he has you, the adventure begins. Your arms are bridges, your shoulders are lookout points and your pockets are caves waiting to be explored. 🧭 When Henry's done conquering new territory, he's happy to settle in close for a long cuddle.\n\nIf you're looking for a little sidekick who wants to be part of your day, Henry is your guy. 💛",
       "gallery": [
-        "media/1798768973945-c826d2.jpg",
+        "media/1798769203022-d95cde.jpg",
         "media/1798769110466-843fd7.jpg"
       ],
       "role": "Adoption"
@@ -180,13 +180,13 @@
       "marking": "Variegated",
       "color": "Silver Russian Dove",
       "eyes": "Black",
-      "cover": "media/1798753129358-7eb244.jpg",
+      "cover": "media/1798318213290-ff6010.jpg",
       "price": "",
       "status": "Available",
       "about": "Say hi to Kota! ✨ \n\n\nWith her curly Rex coat and curly whiskers, this girl looks like she woke up with the perfect case of bedhead, and she wears it beautifully.\n\nKota is a people rat through and through. She'll greet you with little licks, soak up every bit of attention you offer and then set off to explore, usually using you as her jungle gym. 🌿 Up a sleeve, across your shoulders and back again is all in a day's work.\n\nWhen the expedition is over, she loves nothing more than snuggling up close. If you'd like an adventure buddy who doubles as a cuddle bug, Kota is waiting to meet you. 💕",
       "gallery": [
         "media/1798753126162-34b752.jpg",
-        "media/1798318213290-ff6010.jpg"
+        "media/1798753129358-7eb244.jpg"
       ],
       "role": "Adoption"
     },
@@ -201,14 +201,14 @@
       "marking": "Bareback",
       "color": "Blue-Beige",
       "eyes": "Black",
-      "cover": "media/1798752971200-a14a78.jpg",
+      "cover": "media/1798668561007-d39962.jpg",
       "price": "",
       "status": "Available",
       "about": "Buttercup may be named after the toughest Powerpuff Girl, but don't let that fool you. 💚 Around her people, this brave girl turns into a total softie.\n\nShe's the first to volunteer for an adventure, whether that means scaling your leg, scouting out your hood or investigating whatever you're holding. Every mission ends the same way: a few little licks, a request for your full attention and a comfy spot right next to you. 🐀\n\nButtercup is looking for someone who can keep up with her bold side and still has plenty of time for cuddles.",
       "gallery": [
         "media/1798317077963-cb5713.jpg",
         "media/1798317065923-1dde82.jpg",
-        "media/1798668561007-d39962.jpg",
+        "media/1798752971200-a14a78.jpg",
         "media/1798753017334-90ec35.jpg"
       ],
       "role": "Adoption"
@@ -224,14 +224,14 @@
       "marking": "Berkshire",
       "color": "Blue",
       "eyes": "Black",
-      "cover": "media/1798751561877-0f546d.jpg",
+      "cover": "media/1798751604309-114172.jpg",
       "price": "",
       "status": "Available",
       "about": "Warning: Bubbles may cause sudden outbreaks of smiling. 🫧\n\nThis little lady is always up to something. She'll pop up over your shoulder, vanish into your sleeve and reappear somewhere you didn't expect, very pleased with herself. Between adventures, she likes to check in with a few gentle licks, just to make sure you haven't forgotten about her.\n\nAnd when she's finally all played out? She'll snuggle in close and make it very hard for you to get up. 💙",
       "gallery": [
         "media/1798316929115-22a4bc.jpg",
         "media/1798751579719-815587.jpeg",
-        "media/1798751604309-114172.jpg"
+        "media/1798751561877-0f546d.jpg"
       ],
       "role": "Adoption"
     },
@@ -329,5 +329,40 @@
     "extras": true,
     "about": true,
     "views": true
+  },
+  "edits": {},
+  "focus": {},
+  "home": [],
+  "homeFocus": {},
+  "secFocus": {},
+  "homeText": {
+    "heading": "",
+    "missionTitle": "Mission statement",
+    "missionText": "I am a *rat lover* and *rat breeding hobbyist*.\nI love finding *cool breeds*.\nI love meeting *new, interesting rats*.\nThen I bless a *good faith owner* with a *new pet*.",
+    "tagline": "Pet rats raised with care in Allegheny County, Pennsylvania",
+    "sections": [
+      {
+        "title": "Cared for every day",
+        "text": "Our rats get proper nutrition, daily care and plenty of love, so they grow up healthy and happy.",
+        "photo": "random"
+      },
+      {
+        "title": "Handled and socialized",
+        "text": "They spend time with both people and other rats, so they are generally gentle and comfortable being held. Some may give a curious lick or a gentle nibble.",
+        "photo": "random"
+      },
+      {
+        "title": "Meet in person",
+        "text": "We only accept purchases made in person within Allegheny County, which keeps things safe and simple for adopters and rats alike.",
+        "photo": "random"
+      },
+      {
+        "title": "Before you adopt",
+        "text": "Rats need a roomy cage, things to climb and explore, and time out with you every day. They usually live 2 to 3 years.",
+        "photo": "random"
+      }
+    ],
+    "btnRats": "Meet our rats",
+    "btnApply": "Apply to adopt"
   }
 }
